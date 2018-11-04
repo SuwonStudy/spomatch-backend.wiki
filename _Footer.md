@@ -1,1 +1,1 @@
-푸터 테스트
+<button onClick="window.scrollTo({ top: 0, behavior: 'smooth' });">맨 위로 이동하기</button>
